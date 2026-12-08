@@ -19,11 +19,11 @@ Previously a part of:
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Thoughts on PQC Pertaining to Identity Providers](https://andrewdoering.org/blog/2026/thoughts-on-pqc-pertaining-to-identity-providers/?utm_source=atom_feed)
 - [Wiring LiteLLM to Okta Cross App Access: ID-JAG for Self-Hosted MCP Servers](https://andrewdoering.org/blog/2026/litellm-okta-cross-app-access-id-jag/?utm_source=atom_feed)
 - [Tailscale&#39;s undocumented deep links](https://andrewdoering.org/blog/2026/tailscale-navigate-deep-links/?utm_source=atom_feed)
 - [Beyond User Delegation: Anthropic&#39;s Case for a Workload Authorization Grant](https://andrewdoering.org/blog/2026/anthropic-workload-authorization-grant/?utm_source=atom_feed)
 - [Okta&#39;s Agent Gateway: Good, With Gaps](https://andrewdoering.org/blog/2026/okta-agent-gateway-good-with-gaps/?utm_source=atom_feed)
-- [Oktane 2026 Roundup](https://andrewdoering.org/blog/2026/oktane-2026-roundup/?utm_source=atom_feed)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🔭 Currently Working On
